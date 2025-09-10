@@ -24,9 +24,15 @@ WPP's goal is producing a minimal viable product. Below is a comprehensive techn
 
 - [ ] Web-interface for account management, realmlist information, news, etc
 - [ ] Player account management
-- [ ] Realmlist w/ support for multiple servers on one authentication server
-- [ ] MySQL support and integration
+- [x] Realmlist w/ support for multiple servers on one authentication server
+- [x] MySQL support and integration
 - [ ] Player character management (create, delete, etc)
+   - [ ] Class
+   - [ ] Race
+   - [ ] Name
+   - [ ] Design
+- [ ] Two races and two starting zones
+- [ ] PvP 
 - [ ] Quests
 - [ ] NPCs
    - [ ] AI
