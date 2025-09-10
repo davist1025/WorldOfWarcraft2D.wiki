@@ -22,14 +22,18 @@ WPP's goal is producing a minimal viable product. Below is a comprehensive techn
 
 > _Disclaimer: Project status can be updated/changed/modified at any time. Check back frequently._
 
+- [ ] World state synchronization across all players
+   - [ ] Players
+   - [ ] World time
+   - [ ] NPCs
 - [ ] Web-interface for account management, realmlist information, news, etc
 - [ ] Player account management
 - [x] Realmlist w/ support for multiple servers on one authentication server
 - [x] MySQL support and integration
 - [ ] Player character management (create, delete, etc)
-   - [ ] Class
-   - [ ] Race
-   - [ ] Name
+   - [x] Class
+   - [x] Race
+   - [x] Name
    - [ ] Design
 - [ ] Two races and two starting zones
 - [ ] PvP 
@@ -43,14 +47,14 @@ WPP's goal is producing a minimal viable product. Below is a comprehensive techn
       - [ ] Action/event handlers
       - [ ] Support for multiple menus
       - [ ] Dialogue options
-   - [ ] Flags
+   - [x] Flags
       - Flags indicate what the NPC can do in terms of interaction
    - [ ] Bartering
    - [ ] Loot tables
 - [ ] Game chat
    - [ ] Channels (world, general, trade)
    - [ ] Support for multiple mediums (/say, /yell, /whisper)
-      - [ ] Say
+      - [x] Say
       - [ ] Yell
       - [ ] Whisper
    - [ ] GM-specific chat window
