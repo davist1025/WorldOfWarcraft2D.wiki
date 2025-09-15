@@ -16,6 +16,7 @@ WPP is a collection of projects that all function together:
    * The realmserver; handles the game world's processing.
 * WoW.Server.Shared
    * Shared data between servers.
+* WoW.Web
 
 ## Status
 WPP's goal is producing a minimal viable product. Below is a comprehensive technical roadmap leading up to 0.1:
