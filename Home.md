@@ -10,5 +10,7 @@ WPP is a project aimed at re-creating the vanilla WoW experience in 2D using pix
 
 View the [Trello](https://trello.com/b/4BRTSQXK) for daily work, notes and updates.
 
+Visit the [WoW2D discord](https://discord.gg/hMjEGmx6xR) for more intimate discussion on the project.
+
 ## Do you want to contribute?
 Please reach out to me on Discord first; *xolitude*.
